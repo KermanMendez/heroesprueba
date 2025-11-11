@@ -1,0 +1,47 @@
+<h3>My Heroes</h3>
+
+<div class="content">
+    <ul class="links-blocks">
+        <li class="link-item">
+            <a routerLink="/">
+                Dashboard
+            </a>
+        </li>
+        <li class="link-item">
+            <a routerLink="/heroes">
+                Heroes
+            </a>
+        </li>
+    </ul>
+
+@if (heroes) {
+    <ul class="heroes-list">
+        @for (hero of heroes; track hero.id) {
+            <li class="hero-item">
+                <!-- <a routerLink="/hero">-->
+                <a [routerLink]="['/hero', hero.id]">
+                    <div class="left-side">
+                        {{hero.id}}
+                    </div>
+                    <div class="main">
+                        {{hero.name}}
+                    </div>
+                </a>
+                <div class="right-side" (click)="onRemove(hero)">
+                    X
+                </div>
+            </li>
+        }
+    </ul>
+}
+
+<form [formGroup]="heroForm">
+    <label for="id">ID</label> <br>
+    <input id="id" formControlName="id" type="number"/><br>
+    <br>
+    <br>
+    <label for="name">Name</label> <br>
+    <input id="name" formControlName="name" type="text"/><br>
+
+    <button (click)="onSubmit()">Create</button>
+</form>

@@ -1,0 +1,23 @@
+
+.heroes-blocks {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+
+}
+.heroes-blocks li {
+    list-style-type: none;
+
+}
+
+.heroes-blocks li a {
+    margin: 15px;
+    padding: 10px 15px;
+    background-color: #1d3e55;
+    color: white;
+    text-decoration: none;
+}
+
+h3 {
+    text-align: center;
+}

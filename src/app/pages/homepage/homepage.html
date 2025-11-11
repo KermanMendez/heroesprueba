@@ -1,0 +1,15 @@
+<h3>Top Heroes</h3>
+<div class="content">
+    @if (heroes$ | async; as heroes) {
+        <ul class="heroes-blocks">
+            @for (hero of heroes; track hero.id) {
+                <li class="hero-item">
+                    <a [routerLink]="['/hero', hero.id]">
+                        {{hero.name}}
+                    </a>
+                </li>
+            }
+        </ul>
+    }
+    
+</div>

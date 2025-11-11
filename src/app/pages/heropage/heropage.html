@@ -1,0 +1,35 @@
+
+<div class="content">
+    <ul class="links-blocks">
+        <li class="link-item">
+            <a routerLink="/">
+                Dashboard
+            </a>
+        </li>
+        <li class="link-item">
+            <a routerLink="/heroes">
+                Heroes
+            </a>
+        </li>
+    </ul>
+
+    @if (hero) {
+        <div class="hero-data">
+            <div class="details"> {{this.heroForm.value.name}} details</div>
+            <div>id: {{this.heroForm.value.id}}</div>
+        </div>
+
+        <form [formGroup]="heroForm">
+            <label for="id">ID</label>
+            <br>
+            <input id="id" formControlName="id" type="number"/>
+            <br>
+            <br>
+            <label for="name">Name</label> <br>
+            <input id="name" formControlName="name" type="text"/><br>
+
+            <button (click)="onSubmit()">Modify</button>
+        </form>
+    }
+
+</div>

@@ -1,0 +1,29 @@
+
+.links-blocks {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+
+}
+.links-blocks li {
+    list-style-type: none;
+
+}
+
+.links-blocks li a {
+    margin: 15px;
+    padding: 10px 15px;
+    background-color: #c4c4c4;
+    color: #212121;
+    text-decoration: none;
+}
+
+h3 {
+    text-align: center;
+}
+
+.hero-data .details {
+    color: #747272;
+    font-weight: bold;
+    font-size: 2em;
+}
